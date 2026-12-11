@@ -9,7 +9,7 @@ checksum:
   - linux
 registries:
 - type: standard
-  ref: v4.599.0 # renovate: depName=aquaproj/aqua-registry
+  ref: v4.601.0 # renovate: depName=aquaproj/aqua-registry
 packages:
 - name: anchore/syft@v1.57.2
 - name: oras-project/oras@v1.4.0
@@ -18,4 +18,4 @@ packages:
 - name: mikefarah/yq@v4.54.3
 - name: GoogleContainerTools/container-structure-test@v1.22.1
 - name: pre-commit/pre-commit@v4.7.0
-- name: golang/vuln/govulncheck@v1.10.0
+- name: golang/vuln/govulncheck@v1.11.0
