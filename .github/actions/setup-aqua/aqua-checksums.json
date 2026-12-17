@@ -151,6 +151,16 @@
       "algorithm": "sha256"
     },
     {
+      "id": "github_release/github.com/anchore/syft/v1.58.0/syft_1.58.0_linux_amd64.tar.gz",
+      "checksum": "8BF6B1B9F1CD0B9EACA595F8F4B45F5D2815850A5B0F78D31FAC0023772D24E8",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/anchore/syft/v1.58.0/syft_1.58.0_linux_arm64.tar.gz",
+      "checksum": "3D9C44F7CE58599D3BD81461DFEC1DB79D0DF5590485376831B079896448B1E2",
+      "algorithm": "sha256"
+    },
+    {
       "id": "github_release/github.com/mikefarah/yq/v4.53.3/yq_linux_amd64",
       "checksum": "2148F058B3D9BE6348C7F261F504E53C52FFC4ADDCCC9659A82866E73BCA0AC62F9443D146932C547EFE54748700AC5A1633D9AFF01BA5605EEDDBF58FF880B5",
       "algorithm": "sha512"
@@ -211,6 +221,16 @@
       "algorithm": "sha512"
     },
     {
+      "id": "github_release/github.com/mikefarah/yq/v4.55.1/yq_linux_amd64",
+      "checksum": "575A6ECF89867EC26AF3B9DA1477F559E2C7FA5254E53A9D39E98847CB63D8C36B5ECD1CE1BCDFDE4D4F211361132DF8D9054B041881298B66D384D917E75366",
+      "algorithm": "sha512"
+    },
+    {
+      "id": "github_release/github.com/mikefarah/yq/v4.55.1/yq_linux_arm64",
+      "checksum": "56149AE6EDDCFA8B7C51D07CBE25F4B6BCFF5D1D79E8A7FFADC28A0E2B4DF0EF01F5C9E896180A7FB7C8BC456C59E4077469249E73C905B5EABF34D9F82E3561",
+      "algorithm": "sha512"
+    },
+    {
       "id": "github_release/github.com/oras-project/oras/v1.3.3/oras_1.3.3_linux_amd64.tar.gz",
       "checksum": "9CE999F8D2DE03FC03968B29D743077A58783E545E5EAA53917CA177352D0E59",
       "algorithm": "sha256"
@@ -258,6 +278,16 @@
     {
       "id": "github_release/github.com/oras-project/oras/v1.4.0/oras_1.4.0_linux_arm64.tar.gz",
       "checksum": "0791FC200831563E498638D30E8EE8AAC20AD1DA2610760120FE3F770E12A8A4",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/oras-project/oras/v1.5.0/oras_1.5.0_linux_amd64.tar.gz",
+      "checksum": "A3F9600EDE822FA0EACC1160CB27243C1253F62CF2DDADA7BEBE203C551E6BB6",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/oras-project/oras/v1.5.0/oras_1.5.0_linux_arm64.tar.gz",
+      "checksum": "26A0CC897D9237B828C997B767D096798CDB46184183E20765D623EDAF3EBA95",
       "algorithm": "sha256"
     },
     {
@@ -388,6 +418,16 @@
     {
       "id": "http/get.helm.sh/helm-v4.3.2-linux-arm64.tar.gz",
       "checksum": "DF31CB61680EF728F82C770E5280DD565617BEE6B039D37E85C677288BE4BBB0",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "http/get.helm.sh/helm-v4.3.3-linux-amd64.tar.gz",
+      "checksum": "6CDF79E68DA335E67F615C89C9FF090FF4733DBFEF5EE8FD5F93FFBDD7460656",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "http/get.helm.sh/helm-v4.3.3-linux-arm64.tar.gz",
+      "checksum": "4DF87B2EB63600185B960EFB3EB16524E4CC50A0165555943639FAE4CA462637",
       "algorithm": "sha256"
     },
     {
@@ -618,6 +658,41 @@
     {
       "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.594.0/registry.yaml",
       "checksum": "95FD865CF0477121F0C95AF5E9FD94181BE1F57473F4DE126CB427D620659A39",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.596.0/registry.yaml",
+      "checksum": "6BA12426C6B8A03CDF60963E23BD6782DC660B68DDF4CCCC072B3F973D0DC4B3",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.598.0/registry.yaml",
+      "checksum": "DBFBBABF36411DE0EA5749501E620D674B8EE2A965A982DF2C551D2D948B526F",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.599.0/registry.yaml",
+      "checksum": "60B03E1C70778C1DA33C48F4E2BC73FC8B23AC3BC8CCF33FD2F6EF1411B202DB",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.601.0/registry.yaml",
+      "checksum": "49F4D17DDD15560355424A4B6E67AA9AEF84506A2F685C4AFA138FF1ED71894F",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.604.1/registry.yaml",
+      "checksum": "D3FCFA96EDB3E7724DD4964AA7D50FB87666F94F9F415D343E6F04B9C26F716F",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.605.0/registry.yaml",
+      "checksum": "E92609B67AB7971369C47C049701CC136743C25B9518DDD004D0C62413CD02E4",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.606.0/registry.yaml",
+      "checksum": "6A9A3586DB7D9363205B983EDEB60EDAEA3643CCCC3E96BABF789CB6EF3D10F4",
       "algorithm": "sha256"
     }
   ]
