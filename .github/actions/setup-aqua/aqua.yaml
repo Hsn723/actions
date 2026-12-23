@@ -9,7 +9,7 @@ checksum:
   - linux
 registries:
 - type: standard
-  ref: v4.607.0 # renovate: depName=aquaproj/aqua-registry
+  ref: v4.610.0 # renovate: depName=aquaproj/aqua-registry
 packages:
 - name: anchore/syft@v1.58.0
 - name: oras-project/oras@v1.5.0
