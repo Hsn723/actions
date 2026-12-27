@@ -26,7 +26,7 @@ jobs:
     name: Govulncheck
     runs-on: ubuntu-latest
     env:
-      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GITHUB_TOKEN: ${{ github.token }}
       MARKER: "<!-- govulncheck-report -->"
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -52,8 +52,23 @@ jobs:
         uses: github/codeql-action/upload-sarif@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
         with:
           sarif_file: govulncheck.report
+      - name: Upload report artifact (fork PRs)
+        if: >-
+          ${{ inputs.issue-id != '' &&
+          github.event_name == 'pull_request' &&
+          github.event.pull_request.head.repo.full_name != github.repository
+          }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: govulncheck-report
+          path: govulncheck.report
+          if-no-files-found: error
+          retention-days: 14
       - name: Create or update issue comment
-        if: ${{ inputs.issue-id != '' }}
+        if: >-
+          ${{ inputs.issue-id != '' &&
+          github.event.pull_request.head.repo.full_name == github.repository
+          }}
         run: |
           COMMENT_ID=$(gh api repos/${{ github.repository }}/issues/${{inputs.issue-id}}/comments \
             --jq ".[] | select(.body | contains(\"${MARKER}\")) | .id" | head -n 1)
